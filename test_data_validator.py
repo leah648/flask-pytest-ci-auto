@@ -1,6 +1,7 @@
 import pytest
 from data_validator import is_positive, is_in_range, is_integer
 
+
 # Tests for is_positive
 def test_is_positive_with_positive_number():
     assert is_positive(5) is True
